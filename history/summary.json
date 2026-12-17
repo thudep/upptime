@@ -13,7 +13,7 @@
     "time": 165,
     "timeDay": 159,
     "timeWeek": 167,
-    "timeMonth": 155,
+    "timeMonth": 150,
     "timeYear": 149,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 1149,
     "timeDay": 1309,
     "timeWeek": 1234,
-    "timeMonth": 1543,
+    "timeMonth": 1552,
     "timeYear": 1166,
     "dailyMinutesDown": {
       "2026-01-06": 23,
@@ -61,7 +61,7 @@
     "time": 727,
     "timeDay": 774,
     "timeWeek": 788,
-    "timeMonth": 742,
+    "timeMonth": 739,
     "timeYear": 628,
     "dailyMinutesDown": {
       "2026-01-07": 50,
@@ -157,7 +157,7 @@
     "time": 142,
     "timeDay": 186,
     "timeWeek": 172,
-    "timeMonth": 164,
+    "timeMonth": 160,
     "timeYear": 140,
     "dailyMinutesDown": {}
   },
@@ -175,7 +175,7 @@
     "time": 162,
     "timeDay": 126,
     "timeWeek": 139,
-    "timeMonth": 129,
+    "timeMonth": 126,
     "timeYear": 164,
     "dailyMinutesDown": {
       "2026-02-24": 62,
@@ -189,14 +189,14 @@
     "slug": "c-language-contest-fileserver",
     "status": "up",
     "uptime": "95.43%",
-    "uptimeDay": "99.20%",
-    "uptimeWeek": "99.89%",
-    "uptimeMonth": "99.97%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.55%",
     "time": 1098,
     "timeDay": 2481,
     "timeWeek": 1573,
-    "timeMonth": 1344,
+    "timeMonth": 1348,
     "timeYear": 1111,
     "dailyMinutesDown": {
       "2026-01-07": 49,
@@ -204,8 +204,7 @@
       "2026-05-07": 1440,
       "2026-05-06": 455,
       "2026-08-08": 137,
-      "2026-11-01": 69,
-      "2026-12-17": 11
+      "2026-11-01": 69
     }
   },
   {
@@ -222,7 +221,7 @@
     "time": 128,
     "timeDay": 121,
     "timeWeek": 128,
-    "timeMonth": 152,
+    "timeMonth": 150,
     "timeYear": 128,
     "dailyMinutesDown": {
       "2026-04-16": 79
@@ -235,14 +234,14 @@
     "slug": "medical-physics-challenge-fileserver",
     "status": "up",
     "uptime": "98.02%",
-    "uptimeDay": "99.54%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "98.02%",
     "time": 1111,
     "timeDay": 1329,
     "timeWeek": 1279,
-    "timeMonth": 1235,
+    "timeMonth": 1236,
     "timeYear": 1111,
     "dailyMinutesDown": {
       "2026-04-11": 313,
@@ -256,8 +255,7 @@
       "2026-06-08": 902,
       "2026-06-07": 67,
       "2026-08-08": 132,
-      "2026-11-01": 65,
-      "2026-12-17": 7
+      "2026-11-01": 65
     }
   },
   {
@@ -274,7 +272,7 @@
     "time": 842,
     "timeDay": 785,
     "timeWeek": 750,
-    "timeMonth": 755,
+    "timeMonth": 745,
     "timeYear": 810,
     "dailyMinutesDown": {
       "2026-01-03": 971,
